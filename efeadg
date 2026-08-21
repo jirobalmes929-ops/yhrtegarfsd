@@ -1,0 +1,6 @@
+--[[
+	WARNING: Heads up! This script has not been verified by ScriptBlox. Use at your own risk!
+]]
+--[[ Lua2Loadstring Converter | By @mizuscripts ]]
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/mizu-dump/Lua2Loadstring/refs/heads/main/Main/Loader.lua"))()
